@@ -1,0 +1,6 @@
+{
+  "name": "Unisoc BSL Studio — Moto G20",
+  "description": "Generador de aplicación Python GUI e inspector HDLC/XML para inicialización FDL y repartición segura del Motorola Moto G20 (Unisoc T700) omitiendo Send96PacConf (0x96).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
